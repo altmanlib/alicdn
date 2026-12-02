@@ -1,0 +1,8 @@
+build/
+dist/
+alicdn
+*.exe
+.env
+*.log
+.idea/
+.DS_Store
